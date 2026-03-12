@@ -25,9 +25,25 @@ export const Colors = {
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
   },
+  random:{
+    background: '#fff',
+    text: '#FFE81F',
+    primary: '#01BEE5',
+    secondary: '#0094DD',
+    dark: '#000000',
+    light: '#e6e6e6',
+    primaryLight: '#E9F9FF',
+    muted: '#666',
+  }
 };
 
-export const Fonts = Platform.select({
+export const Fonts = {
+  brand: 'Nunito',
+  brandBold: 'Nunito_700Bold',
+  brandBlack: 'Nunito_900Black',
+};
+
+export const Fontss = Platform.select({
   ios: {
     /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: 'system-ui',
@@ -51,3 +67,4 @@ export const Fonts = Platform.select({
     mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
   },
 });
+
